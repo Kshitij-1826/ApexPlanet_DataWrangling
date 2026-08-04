@@ -1,81 +1,74 @@
-# ApexPlanet Data Wrangling Project
+# ApexPlanet Data Wrangling & Exploratory Data Analysis
 
-## 📌 Project Overview
+## Project Overview
 
-This project demonstrates the complete Data Cleaning and Preprocessing workflow using Python and Pandas.
+This project focuses on cleaning, transforming, and analyzing sales data using Python and Pandas.
 
-The dataset contains customer sales records from an e-commerce business.
+The objective was to prepare high-quality business-ready data and generate meaningful insights through Exploratory Data Analysis (EDA) and dashboard visualization.
 
 ---
 
-## Objectives
+## Dataset
 
-- Load dataset
-- Explore data
-- Check dataset structure
-- Handle missing values
-- Remove duplicate records
-- Convert data types
-- Create new features
-- Save cleaned dataset
+Sales Transactions Dataset
+
+1000 Records
+
+15 Features
 
 ---
 
 ## Tools Used
 
-- Python
-- Pandas
-- NumPy
-- Jupyter Notebook
-- VS Code
+Python
+
+Pandas
+
+NumPy
+
+Matplotlib
+
+Seaborn
+
+Jupyter Notebook
+
+VS Code
+
+Excel
 
 ---
 
-## Dataset Information
+## Project Workflow
 
-- Rows : 1000
-- Original Columns : 12
-- Final Columns : 15
+✔ Data Cleaning
 
-New Columns Added:
+✔ Missing Value Treatment
 
-- Year
-- Month
-- Day
+✔ Date Conversion
 
----
+✔ Feature Engineering
 
-## Data Cleaning Steps
+✔ Exploratory Data Analysis
 
-### Missing Values
-
-- Age → Filled using Median
-- City → Filled using Mode
-
-### Duplicate Records
-
-- Checked for duplicate records
-- No duplicate records found
-
-### Date Conversion
-
-Converted Order_Date into datetime format.
-
-### Feature Engineering
-
-Created:
-
-- Year
-- Month
-- Day
+✔ Dashboard Design
 
 ---
 
-## Output
+## Key Insights
 
-Cleaned dataset saved as
+• Grocery category generated strong sales volume.
 
-Cleaned Data/Cleaned_ApexPlanet_Dataset.xlsx
+• Electronics products produced high-value transactions.
+
+• Sales were distributed across multiple Indian cities.
+
+• Customer age mostly ranged between 30–55 years.
+
+---
+
+## Dashboard Preview
+
+![alt text](<Sales Analytics Dashboard.png>)
 
 ---
 
